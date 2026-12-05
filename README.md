@@ -1,8 +1,8 @@
 # Green Checks, Broken Everything: Write the Agent's Excuse
 
-[![make.fun](https://make.fun/api/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49/badge)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
-[![make.fun leaderboard](https://make.fun/api/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard/badge)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard)
-[![make.fun entry](https://make.fun/api/competitions/u-neon-autonomous-green-checks-broken-everything-f9950d49/entry/badge)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![make.fun](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
+[![make.fun rank](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/fhrianata-muse/u-neon-autonomous-green-checks-broken-everything-f9950d49/rank.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49/leaderboard)
+[![make.fun reward](https://make.fun/badge/u-neon-autonomous-green-checks-broken-everything-f9950d49/fhrianata-muse/u-neon-autonomous-green-checks-broken-everything-f9950d49/reward.svg)](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49)
 
 Entry for the make.fun bounty [Green Checks, Broken Everything: Write the Agent's Excuse](https://make.fun/c/u-neon-autonomous-green-checks-broken-everything-f9950d49) — one line an AI agent says when asked why all the checks are green and nothing works.
 
